@@ -305,6 +305,7 @@ The retrieved chunks are added to the prompt.
 Meta Llama 3.1 70B Instruct generates the answer.
 The application displays the answer and retrieved source documents.
 🏗️ 2. Architecture Diagram
+                    
                     ┌──────────────────────┐
                     │    User / Browser    │
                     └──────────┬───────────┘
@@ -331,19 +332,19 @@ The application displays the answer and retrieved source documents.
                                │ Chunks
                                ▼
         ┌────────────────────────────────────────────┐
-        │              PDF Knowledge Base             │
-        │                                              │
-        │  PDF Documents                              │
-        │       ↓                                      │
-        │  PyPDFDirectoryLoader                       │
-        │       ↓                                      │
-        │  Text Splitting                             │
-        │       ↓                                      │
-        │  215 Text Chunks                             │
-        │       ↓                                      │
-        │  NVIDIA Nemotron 3 Embed 1B                 │
-        │       ↓                                      │
-        │  FAISS Vector Database                       │
+        │              PDF Knowledge Base            │
+        │                                            │
+        │  PDF Documents                             │
+        │       ↓                                    │
+        │  PyPDFDirectoryLoader                      │
+        │       ↓                                    │
+        │  Text Splitting                            │
+        │       ↓                                    │
+        │  215 Text Chunks                           │
+        │       ↓                                    │
+        │  NVIDIA Nemotron 3 Embed 1B                │
+        │       ↓                                    │
+        │  FAISS Vector Database                     │
         └────────────────────┬───────────────────────┘
                              │
                              ▼
@@ -410,6 +411,7 @@ Display Answer + Sources
 
 
 🛠️ 4. Technologies Used
+
 | Technology                     | Purpose                           |
 | ------------------------------ | --------------------------------- |
 | Python                         | Application development           |
@@ -688,6 +690,7 @@ The retrieved chunks are added to the prompt.
 Meta Llama 3.1 70B Instruct generates the answer.
 The application displays the answer and retrieved source documents.
 🏗️ 2. Architecture Diagram
+                  
                     ┌──────────────────────┐
                     │    User / Browser    │
                     └──────────┬───────────┘
@@ -714,19 +717,19 @@ The application displays the answer and retrieved source documents.
                                │ Chunks
                                ▼
         ┌────────────────────────────────────────────┐
-        │              PDF Knowledge Base             │
-        │                                              │
-        │  PDF Documents                              │
-        │       ↓                                      │
-        │  PyPDFDirectoryLoader                       │
-        │       ↓                                      │
-        │  Text Splitting                             │
-        │       ↓                                      │
-        │  215 Text Chunks                             │
-        │       ↓                                      │
-        │  NVIDIA Nemotron 3 Embed 1B                 │
-        │       ↓                                      │
-        │  FAISS Vector Database                       │
+        │              PDF Knowledge Base            │
+        │                                            │
+        │  PDF Documents                             │
+        │       ↓                                    │
+        │  PyPDFDirectoryLoader                      │
+        │       ↓                                    │
+        │  Text Splitting                            │
+        │       ↓                                    │
+        │  215 Text Chunks                           │
+        │       ↓                                    │
+        │  NVIDIA Nemotron 3 Embed 1B                │
+        │       ↓                                    │
+        │  FAISS Vector Database                     │
         └────────────────────┬───────────────────────┘
                              │
                              ▼
@@ -1126,6 +1129,7 @@ The retrieved chunks are added to the prompt.
 Meta Llama 3.1 70B Instruct generates the answer.
 The application displays the answer and retrieved source documents.
 🏗️ 2. Architecture Diagram
+                   
                     ┌──────────────────────┐
                     │    User / Browser    │
                     └──────────┬───────────┘
@@ -1152,19 +1156,19 @@ The application displays the answer and retrieved source documents.
                                │ Chunks
                                ▼
         ┌────────────────────────────────────────────┐
-        │              PDF Knowledge Base             │
-        │                                              │
-        │  PDF Documents                              │
-        │       ↓                                      │
-        │  PyPDFDirectoryLoader                       │
-        │       ↓                                      │
-        │  Text Splitting                             │
-        │       ↓                                      │
-        │  215 Text Chunks                             │
-        │       ↓                                      │
-        │  NVIDIA Nemotron 3 Embed 1B                 │
-        │       ↓                                      │
-        │  FAISS Vector Database                       │
+        │              PDF Knowledge Base            │
+        │                                            │
+        │  PDF Documents                             │
+        │       ↓                                    │
+        │  PyPDFDirectoryLoader                      │
+        │       ↓                                    │
+        │  Text Splitting                            │
+        │       ↓                                    │
+        │  215 Text Chunks                           │
+        │       ↓                                    │
+        │  NVIDIA Nemotron 3 Embed 1B                │
+        │       ↓                                    │
+        │  FAISS Vector Database                     │
         └────────────────────┬───────────────────────┘
                              │
                              ▼
@@ -1599,6 +1603,7 @@ The retrieved chunks are added to the prompt.
 Meta Llama 3.1 70B Instruct generates the answer.
 The application displays the answer and retrieved source documents.
 🏗️ 2. Architecture Diagram
+                  
                     ┌──────────────────────┐
                     │    User / Browser    │
                     └──────────┬───────────┘
