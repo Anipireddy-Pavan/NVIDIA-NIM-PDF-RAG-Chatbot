@@ -30,6 +30,7 @@ Meta Llama 3.1 70B Instruct generates the answer.
 The application displays the answer and retrieved source documents.
 
 🏗️ 2. Architecture Diagram
+                 
                     ┌──────────────────────┐
                     │    User / Browser    │
                     └──────────┬───────────┘
